@@ -1,0 +1,12 @@
+{
+"image": "mcr.microsoft.com/devcontainers/universal:2",
+"customizations": {
+"codespaces": {
+"repositories": {
+"Mastero21/ndp-lab06-prywatne": {
+"permissions": { "contents": "write" }
+}
+}
+}
+}
+}
